@@ -43,7 +43,7 @@ function buildLineTokenStrings(textA, textB) {
   }
 
   function toTokenString(lines) {
-    const out = new Array(lines.length);
+    const out = Array.from({ length: lines.length });
     for (let i = 0; i < lines.length; i++) out[i] = tokenForLine(lines[i]);
     return out.join('');
   }
